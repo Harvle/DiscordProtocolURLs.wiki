@@ -45,6 +45,7 @@
 > [guildSettingsOverview](#guildsettingsoverviewguildid-discordclickable)  
 > [guildSettingsPartner](#guildsettingspartnerguildid-discordclickable)  
 > [guildSettingsRoles](#guildsettingsrolesguildid-discordclickable)  
+> [guildSettingsRoleSubscriptions](#guildsettingsrolesubscriptionsguildid-discordclickable)  
 > [guildSettingsStickers](#guildsettingsstickersguildid-discordclickable)  
 > [guildSettingsVanityURL](#guildsettingsvanityurlguildid-discordclickable)  
 > [guildSettingsWidget](#guildsettingswidgetguildid-discordclickable)  
@@ -56,7 +57,7 @@
 > [newServer](#newserverdiscordclickable)  
 > [serverInvite](#serverinviteinvitecode-discordclickable)  
 > [serverInviteWithLogin](#serverinvitewithlogininvitecode-discordclickable)  
-> ~~[store](#storediscordclickable-%EF%B8%8F)~~ ⚠️  
+> [store](#storediscordclickable-%EF%B8%8F)  
 > ~~[storePageApplication](#storepageapplicationapplicationid-discordclickable-%EF%B8%8F)~~ ⚠️  
 > ~~[storePageSKU](#storepageskuskuid-discordclickable-%EF%B8%8F)~~ ⚠️  
 > [userProfile](#userprofileuserid-discordclickable)  
@@ -606,6 +607,18 @@
 > **Returns:** [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)  
 > _The URL as a string, optionally with clickable markdown_
 
+### .guildSettingsRoleSubscriptions(guildId, discordClickable)
+> Goes to the specified guild's role subscriptions settings page  
+> * Link format: `discord://-/guilds/<guildId>/settings/role-subscriptions`  
+> 
+> | Parameter | Type | Optional | Default Value | Description |
+> | --------- | ---- | -------- | ------------- | ----------- |
+> | `guildId` | [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | ❌ | _none_ | The guild ID to use |
+> | `discordClickable` | [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) | ✔️ | `false` | If true, will build a link that will be clickable in Discord |
+>
+> **Returns:** [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)  
+> _The URL as a string, optionally with clickable markdown_
+
 ### .guildSettingsStickers(guildId, discordClickable)
 > Goes to the specified guild's stickers settings page  
 > * Link format: `discord://-/guilds/<guildId>/settings/stickers`  
@@ -734,9 +747,7 @@
 > **Returns:** [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)  
 > _The URL as a string, optionally with clickable markdown_
 
-### ~~.store(discordClickable)~~ ⚠️
-> **DEPRECATED:** Discord has removed support for the store, thus this URL no longer works!  
->
+### .store(discordClickable)
 > Goes to the store page  
 > * Link format: `discord://-/store`  
 > 
