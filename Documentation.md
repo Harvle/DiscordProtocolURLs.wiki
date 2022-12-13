@@ -57,7 +57,7 @@
 > [newServer](#newserverdiscordclickable)  
 > [serverInvite](#serverinviteinvitecode-discordclickable)  
 > [serverInviteWithLogin](#serverinvitewithlogininvitecode-discordclickable)  
-> [store](#storediscordclickable-%EF%B8%8F)  
+> [store](#storediscordclickable)  
 > ~~[storePageApplication](#storepageapplicationapplicationid-discordclickable-%EF%B8%8F)~~ ⚠️  
 > ~~[storePageSKU](#storepageskuskuid-discordclickable-%EF%B8%8F)~~ ⚠️  
 > [userProfile](#userprofileuserid-discordclickable)  
