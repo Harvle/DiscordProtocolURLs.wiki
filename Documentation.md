@@ -3,7 +3,7 @@
 > [LibraryActionName](#LibraryActionName)  
 
 ### Methods
-> _[_buildurlurl-clickable-🅿](#_buildURLurl-clickable)_ 🅿  
+> _[_buildurl](#_buildurlurl-clickable-🅿)_ 🅿  
 > [accountLogin](#accountLoginredirectto-discordClickable)  
 > [accountRegister](#accountRegisterredirectto-discordClickable)  
 > [accountReset](#accountResetdiscordClickable)  
