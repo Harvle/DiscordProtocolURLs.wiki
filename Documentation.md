@@ -3,7 +3,7 @@
 > [LibraryActionName](#LibraryActionName)  
 
 ### Methods
-> _[_buildurl](#_buildurlurl-clickable-🅿)_ 🅿  
+> _[_buildURL](#_buildURLurl-clickable)_ 🅿  
 > [accountLogin](#accountLoginredirectto-discordClickable)  
 > [accountRegister](#accountRegisterredirectto-discordClickable)  
 > [accountReset](#accountResetdiscordClickable)  
@@ -42,6 +42,7 @@
 > [guildSettingsMemberVerification](#guildsettingsmemberverificationguildid-discordclickable)  
 > [guildSettingsMembers](#guildsettingsmembersguildid-discordclickable)  
 > [guildSettingsModeration](#guildsettingsmoderationguildid-discordclickable)  
+> [guildSettingsOnboarding](#guildsettingsonboardingguildid-discordclickable)  
 > [guildSettingsOverview](#guildsettingsoverviewguildid-discordclickable)  
 > [guildSettingsPartner](#guildsettingspartnerguildid-discordclickable)  
 > [guildSettingsRoles](#guildsettingsrolesguildid-discordclickable)  
@@ -562,6 +563,18 @@
 ### .guildSettingsModeration(guildId, discordClickable)
 > Goes to the specified guild's moderation settings page  
 > * Link format: `discord://-/guilds/<guildId>/settings/moderation`  
+> 
+> | Parameter | Type | Optional | Default Value | Description |
+> | --------- | ---- | -------- | ------------- | ----------- |
+> | `guildId` | [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) | ❌ | _none_ | The guild ID to use |
+> | `discordClickable` | [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean) | ✔️ | `false` | If true, will build a link that will be clickable in Discord |
+>
+> **Returns:** [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)  
+> _The URL as a string, optionally with clickable markdown_
+
+### .guildSettingsOnboarding(guildId, discordClickable)
+> Goes to the specified guild's onboarding settings page  
+> * Link format: `discord://-/guilds/<guildId>/settings/onboarding`  
 > 
 > | Parameter | Type | Optional | Default Value | Description |
 > | --------- | ---- | -------- | ------------- | ----------- |
